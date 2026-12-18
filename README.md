@@ -1,6 +1,6 @@
 # Inventor Drawing AI: Letting an LLM Plan Engineering Drawings Without Ever Touching CAD
 
-<!-- add image: ![Hero infographic](images/hero-infographic.png) -->
+![Hero infographic](images/hero-infographic.png)
 <!-- Hero poster: CHALLENGE / SOLUTION / IMPACT one-pager. Left: manual view-by-view drafting and unchecked drawings. Centre: 3D model -> AI plan -> deterministic drawing, review panel. Right: "AI decides, code draws" with the 13 review checks and 3 contracts as headline numbers. -->
 
 > **The AI decides. It never touches the drawing.**
@@ -64,7 +64,7 @@ flowchart LR
     U -- "human approval" --> E
 ```
 
-<!-- add image: ![Architecture infographic](images/architecture-infographic.png) -->
+![Architecture infographic](images/architecture-infographic.png)
 <!-- Infographic: the decision/execution boundary. Left column "Decision layer (no CAD reference)": contracts, LLM client, UI. Right column "Execution layer (Inventor)": extractor, executor, reviewer, marker. Only JSON arrows cross a bold vertical wall labelled "compiler-enforced boundary". -->
 
 **Extraction.** The extractor reads identity and iProperties, mass and material, the bounding envelope, holes with thread data, fillets, chamfers, circular and rectangular patterns, named parameters and, for assemblies, the component structure. It packs this into the geometry summary.
